@@ -1,4 +1,4 @@
-# Susu Bersama – Catatan ASI Si Kecil
+# Susu Asi Sikecil
 
 Aplikasi gratis untuk mencatat minum bayi: **DBF, ASI perah, sufor**, **pumping**, serta **berat dan tinggi badan** dengan grafik WHO.
 Semua data tersimpan **hanya di HP kamu**. Tidak ada akun, tidak ada server, tidak ada pelacak.
